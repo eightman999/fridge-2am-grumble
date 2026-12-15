@@ -1,7 +1,7 @@
 import os
 from pathlib import Path
 
-TEXT = "3:02 AM - It's the fridge. We need to talk about the cheese. Again."
+TEXT = "FRIDGE (3:02 AM): The cheese is gone, the milk has questions, and we both know it was you."
 
 
 def main() -> None:
