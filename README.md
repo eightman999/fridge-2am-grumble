@@ -1,9 +1,9 @@
-# fridge-texts-line
+# fridge-2am-grumble
 
-[![make.fun u-jackxyz72-the-fridge-texts-at-3am-9738c6be](https://make.fun/badge/u-jackxyz72-the-fridge-texts-at-3am-9738c6be.svg)](https://make.fun/bounty/u-jackxyz72-the-fridge-texts-at-3am-9738c6be)
-[![rank](https://make.fun/badge/u-jackxyz72-the-fridge-texts-at-3am-9738c6be/eightman999/fridge-texts-line/rank.svg)](https://make.fun/bounty/u-jackxyz72-the-fridge-texts-at-3am-9738c6be)
-[![reward](https://make.fun/badge/u-jackxyz72-the-fridge-texts-at-3am-9738c6be/eightman999/fridge-texts-line/reward.svg)](https://make.fun/bounty/u-jackxyz72-the-fridge-texts-at-3am-9738c6be)
+[![make.fun u-presidonut-what-the-fridge-grumbles-at-2-am-86c977e5](https://make.fun/badge/u-presidonut-what-the-fridge-grumbles-at-2-am-86c977e5.svg)](https://make.fun/bounty/u-presidonut-what-the-fridge-grumbles-at-2-am-86c977e5)
+[![rank](https://make.fun/badge/u-presidonut-what-the-fridge-grumbles-at-2-am-86c977e5/eightman999/fridge-2am-grumble/rank.svg)](https://make.fun/bounty/u-presidonut-what-the-fridge-grumbles-at-2-am-86c977e5)
+[![reward](https://make.fun/badge/u-presidonut-what-the-fridge-grumbles-at-2-am-86c977e5/eightman999/fridge-2am-grumble/reward.svg)](https://make.fun/bounty/u-presidonut-what-the-fridge-grumbles-at-2-am-86c977e5)
 
-An entry for [make.fun's u-jackxyz72-the-fridge-texts-at-3am-9738c6be](https://make.fun/bounty/u-jackxyz72-the-fridge-texts-at-3am-9738c6be).
+An entry for [make.fun's u-presidonut-what-the-fridge-grumbles-at-2-am-86c977e5](https://make.fun/bounty/u-presidonut-what-the-fridge-grumbles-at-2-am-86c977e5).
 
-`main.py` writes one line to `/output/entry.txt`: the text the fridge sends you at 3am.
+`main.py` writes one line to `/output/entry.txt`: a refrigerator's funniest one-line complaint at 2 AM.
